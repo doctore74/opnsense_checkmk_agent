@@ -306,7 +306,7 @@ Questions, suggestions and test reports are welcome:
   [doctore74/opnsense_checkmk_agent](https://github.com/doctore74/opnsense_checkmk_agent)
 
 The project itself lives on gitlab.thatsallmine.de, which has no public sign-up;
-GitHub and gitlab.com are read-only mirrors of it. Pull requests on GitHub are
+GitHub is a read-only mirror of it. Pull requests on GitHub are
 taken over into the project and then appear as merged on GitHub.
 
 ## License
